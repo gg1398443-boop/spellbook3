@@ -32,23 +32,28 @@ User.first.sent_requests.build(receiver: User.fourth).save
   end
 end
 
-like = Like.new(post: Post.first, user: User.last)
-if !like.valid?
-  p like.errors.full_messages.to_sentence
-else
-  like.save
+[
+  { post: Post.first, user: User.last },
+  { post: Post.last, user: User.fifth },
+  { post: Post.last, user: User.first }
+].each do |post|
+  like = Like.new(post)
+  if !like.valid?
+    p like.errors.full_messages.to_sentence
+  else
+    like.save
+  end
 end
 
-like = Like.new(post: Post.last, user: User.fifth)
-if !like.valid?
-  p like.errors.full_messages.to_sentence
-else
-  like.save
-end
-
-like = Like.new(post: Post.last, user: User.first)
-if !like.valid?
-  p like.errors.full_messages.to_sentence
-else
-  like.save
+[
+  { post: Post.first, user: User.last, content: "Intersting." },
+  { post: Post.last, user: User.fifth, content: "I think the guy bellow me meant Interesting." },
+  { post: Post.last, user: User.first, content: "Truly, dumb mistake, you forgot the quotes though. (idiot)" }
+].each do |comment|
+  comment = Comment.new(comment)
+  if !comment.valid?
+    p comment.errors.full_messages.to_sentence
+  else
+    comment.save
+  end
 end

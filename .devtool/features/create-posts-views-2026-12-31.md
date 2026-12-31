@@ -1,15 +1,15 @@
 ---
 id: "create-posts-views-2026-12-31"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
 assignee: null
 epic: null
 dueDate: null
 created: "2026-12-31T09:31:46.084Z"
-modified: "2026-12-31T09:31:59.747Z"
+modified: "2026-12-31T13:47:51.744Z"
 completedAt: null
 labels: []
-order: "a5"
+order: "a0"
 ---
 # Create Post Show Page
 
