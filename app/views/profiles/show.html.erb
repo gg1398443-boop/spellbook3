@@ -1,0 +1,21 @@
+<h1>Profile</h1>
+
+<h2>Info</h2>
+
+<% if !@user.profile_url.nil? %>
+    <img src="<%= @user.profile_url %>" alt="profile_picture">    
+<% elsif !@user.gravatar_url.nil? %>
+    <img src="<%= @user.gravatar_url %>" alt="profile_picture">
+<% end %>
+<div>
+    <p><strong>Email: </strong><%= @user.email %></p>
+    <p>Created <strong><%= time_ago_in_words(@user.created_at) %></strong> ago.</p>
+</div>
+
+<hr>
+
+<h2>Posts</h2>
+
+<% @user.posts.each do |post| %>
+    <%= render "posts/post", post: post %>
+<% end %>

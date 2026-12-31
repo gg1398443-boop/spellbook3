@@ -5,6 +5,7 @@ Rails.application.routes.draw do
   resources :posts do
     resources :comments
   end
+  get "/u/:id", to: "profiles#show"
 
   get "auth/:provider/callback", to: "sessions#create"
   get "/login", to: "sessions#new"
