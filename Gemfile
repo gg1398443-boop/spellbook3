@@ -61,4 +61,5 @@ end
 
 gem "devise", "~> 5.0"
 
-gem "omniauth-github", github: "intridea/omniauth-github"
+gem "omniauth-github", github: "omniauth/omniauth-github", branch: "master"
+gem "omniauth-rails_csrf_protection"

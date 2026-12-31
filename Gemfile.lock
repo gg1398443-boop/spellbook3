@@ -1,6 +1,7 @@
 GIT
-  remote: https://github.com/intridea/omniauth-github.git
+  remote: https://github.com/omniauth/omniauth-github.git
   revision: f27bb4e018150d87e9444ad13955acfc9e76f4d7
+  branch: master
   specs:
     omniauth-github (2.0.1)
       omniauth (~> 2.0)
@@ -246,6 +247,9 @@ GEM
     omniauth-oauth2 (1.10.2)
       oauth2 (>= 2.0.26, < 3)
       omniauth (~> 2.3, >= 2.3.1)
+    omniauth-rails_csrf_protection (2.0.1)
+      actionpack (>= 4.2)
+      omniauth (~> 2.0)
     openssl (4.1.0)
     orm_adapter (0.5.0)
     ostruct (0.6.3)
@@ -448,6 +452,7 @@ DEPENDENCIES
   jbuilder
   kamal
   omniauth-github!
+  omniauth-rails_csrf_protection
   propshaft
   puma (>= 5.0)
   rails (~> 8.1.4, >= 8.1.4.1)
@@ -550,6 +555,7 @@ CHECKSUMS
   omniauth (2.4.3) sha256=c71ae97f1efaa14aca180d2a5c4bc062ec2ead1c062b4d6f01f381c084d8ce1d
   omniauth-github (2.0.1)
   omniauth-oauth2 (1.10.2) sha256=7d4985d0beeb56ebdfb585bcf5e5f1437e031a970fd04e6dd5e1abdf760cb036
+  omniauth-rails_csrf_protection (2.0.1) sha256=c6e3204d7e3925bb537cb52d50fdfc9f05293f1a9d87c5d4ab4ca3a39ba8c32d
   openssl (4.1.0) sha256=b5e2d34361ff57a5d8d66ca998da106c07810af57c95b840a470edd65bf2f207
   orm_adapter (0.5.0) sha256=aa5d0be5d540cbb46d3a93e88061f4ece6a25f6e97d6a47122beb84fe595e9b9
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
