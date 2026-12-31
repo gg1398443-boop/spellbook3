@@ -21,3 +21,34 @@ end
 User.first.sent_requests.build(receiver: User.second).save
 User.first.sent_requests.build(receiver: User.first).save
 User.first.sent_requests.build(receiver: User.fourth).save
+
+10.times do |post|
+  post = Post.new(title: "This the #{post}th post", content: "#{post}. Ah yes... #{post}. Such as splending unique number. Is is all over the galaxy and the universe. This number, #{post}, is truly special.", user: User.all[post])
+
+  if !post.valid?
+    p post.errors.full_messages.to_sentence
+  else
+    post.save
+  end
+end
+
+like = Like.new(post: Post.first, user: User.last)
+if !like.valid?
+  p like.errors.full_messages.to_sentence
+else
+  like.save
+end
+
+like = Like.new(post: Post.last, user: User.fifth)
+if !like.valid?
+  p like.errors.full_messages.to_sentence
+else
+  like.save
+end
+
+like = Like.new(post: Post.last, user: User.first)
+if !like.valid?
+  p like.errors.full_messages.to_sentence
+else
+  like.save
+end

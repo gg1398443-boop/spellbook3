@@ -9,4 +9,8 @@ class User < ApplicationRecord
 
   has_many :received_requests, foreign_key: "receiver_id", class_name: "Request"
   has_many :sent_requests, foreign_key: "requestor_id", class_name: "Request"
+
+  has_many :posts
+
+  has_many :likes
 end
