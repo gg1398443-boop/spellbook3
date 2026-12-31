@@ -1,0 +1,16 @@
+<h1>Requests</h1>
+<h2>Received</h2>
+<% @received.each do |request| %>
+    <article>
+        <%= request.requestor.email %>
+        <%= button_to "Accept Request", friendships_path, params: { friendship: { friend_id: request.requestor.id } }, method: :post %>
+    </article>
+<% end %>
+<hr>
+<h2>Sent</h2>
+<% @sent.each do |request| %>
+    <article>
+        <%= request.receiver.email %>
+        <%= button_to "Undo Request", request_path(request), method: :delete %>
+    </article>
+<% end %>
