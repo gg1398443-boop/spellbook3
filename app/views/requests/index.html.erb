@@ -3,7 +3,7 @@
 <% @received.each do |request| %>
     <article>
         <%= request.requestor.email %>
-        <%= button_to "Accept Request", friendships_path, params: { friendship: { friend_id: request.requestor.id } }, method: :post %>
+        <%= render 'accept_request', requestor_id: request.requestor.id %>
     </article>
 <% end %>
 <hr>
@@ -11,6 +11,6 @@
 <% @sent.each do |request| %>
     <article>
         <%= request.receiver.email %>
-        <%= button_to "Undo Request", request_path(request), method: :delete %>
+        <%= render 'undo_request', request: request %>
     </article>
 <% end %>

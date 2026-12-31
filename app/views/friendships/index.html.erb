@@ -1,6 +1,6 @@
 <% @friendships.each do |friendship| %>
     <article>
         <%= friendship.friend.email %>
-        <%= button_to "Undo Friendship", friendship_path(friendship), method: :delete %>
+        <%= render 'undo_friendship', friendship: friendship %>
     </article>
 <% end %>

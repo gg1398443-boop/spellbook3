@@ -1,0 +1,23 @@
+<article>
+    <div>
+        <%= render 'avatar', user: user %>
+        <% if current_user == user%>
+            <span>(You)</span>
+        <% end %>
+        <h2><%= user.email %></h2>
+    </div>
+
+    <% received_request = current_user.received_requests.find_by(requestor_id: user.id) %>
+    <% sent_request = current_user.sent_requests.find_by(receiver_id: user.id) %>
+    <% friendship = current_user.friendships.find_by(friend_id: user.id)%>
+    <% if !received_request.nil? %>
+        <%= render 'requests/accept_request', requestor_id: user.id %>
+    <% elsif !sent_request.nil? %>
+        <%= render 'requests/undo_request', request: sent_request %>
+    <% elsif !friendship.nil? %>
+        <%= render 'friendships/undo_friendship', friendship: friendship %>
+    <% else %>
+        <%= render 'requests/send_request', user: user %>
+    <% end %>
+
+</article>

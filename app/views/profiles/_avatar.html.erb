@@ -1,0 +1,5 @@
+<% if !user.profile_url.nil? %>
+    <img src="<%= user.profile_url %>" alt="profile_picture">    
+<% elsif !user.gravatar_url.nil? %>
+    <img src="<%= user.gravatar_url %>" alt="profile_picture">
+<% end %>

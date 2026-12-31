@@ -2,11 +2,7 @@
 
 <h2>Info</h2>
 
-<% if !@user.profile_url.nil? %>
-    <img src="<%= @user.profile_url %>" alt="profile_picture">    
-<% elsif !@user.gravatar_url.nil? %>
-    <img src="<%= @user.gravatar_url %>" alt="profile_picture">
-<% end %>
+<%= render 'avatar', user: @user %>
 <div>
     <p><strong>Email: </strong><%= @user.email %></p>
     <p>Created <strong><%= time_ago_in_words(@user.created_at) %></strong> ago.</p>
