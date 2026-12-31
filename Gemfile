@@ -60,3 +60,5 @@ group :development do
 end
 
 gem "devise", "~> 5.0"
+
+gem "omniauth-github", github: "intridea/omniauth-github"
