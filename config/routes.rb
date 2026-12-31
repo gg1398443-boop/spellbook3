@@ -21,5 +21,5 @@ Rails.application.routes.draw do
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
   # Defines the root path route ("/")
-  root "requests#index" # temporary while there isn't posts, then it becomes posts#index
+  root "posts#index" # add a navbar later to access requests and all that stuff (if time...)
 end

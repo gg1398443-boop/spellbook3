@@ -35,4 +35,8 @@ class User < ApplicationRecord
       end
       user
   end
+
+  after_create do |user|
+    UserMailer.with(user: user).welcome_email.deliver_later
+  end
 end

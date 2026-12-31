@@ -64,3 +64,5 @@ gem "devise", "~> 5.0"
 gem "omniauth-github", github: "omniauth/omniauth-github", branch: "master"
 gem "omniauth-rails_csrf_protection"
 gem "gravtastic"
+
+gem "letter_opener", group: :development

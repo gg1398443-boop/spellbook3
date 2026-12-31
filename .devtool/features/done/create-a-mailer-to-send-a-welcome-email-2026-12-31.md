@@ -1,15 +1,15 @@
 ---
 id: "create-a-mailer-to-send-a-welcome-email-2026-12-31"
-status: "in-progress"
+status: "done"
 priority: "medium"
 assignee: null
 epic: null
 dueDate: null
 created: "2026-12-31T09:33:55.873Z"
-modified: "2026-12-31T17:48:11.435Z"
-completedAt: null
+modified: "2026-12-31T18:12:54.675Z"
+completedAt: "2026-12-31T18:12:54.675Z"
 labels: []
-order: "a0"
+order: "a8"
 ---
 # Create a Mailer to Send a Welcome Email
 
