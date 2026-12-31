@@ -6,14 +6,31 @@
 </article>
 
 <div>
+    <%= link_to "Go Back", posts_path %>
+    
+    <% if @post.user == current_user %>
+        <%= link_to "Edit Post", edit_post_path(@post) %>
+        <%= button_to "Delete Post", post_path(@post), method: :delete %>
+    <% end %>
+</div>
+
+<div>
     <p><%= pluralize(@post.likes.count, "likes") %></p>
 
     <div class="comments">
-        <% @post.comments.each do |comment| %>
-            <div>
-                <p><%= comment.content %></p>
-                <small>Comment By <%= comment.user.email %></small>
-            </div>
+        <div>
+            <%= form_with(model: [@post, @post.comments.build]) do |form| %>
+                <%= form.text_area :content %>
+                <%= form.submit "Post Comment" %>
+            <% end %>
+        </div>
+        
+        <% @comments.each do |comment| %>
+            <% if comment.id.nil? %>
+                <% break; %>
+            <% end %>
+            
+            <%= render "comments/comment", post: @post, comment: comment %>
         <% end %>
     </div>
 </div>

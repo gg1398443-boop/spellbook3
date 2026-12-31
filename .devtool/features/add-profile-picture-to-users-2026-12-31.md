@@ -1,15 +1,15 @@
 ---
 id: "add-profile-picture-to-users-2026-12-31"
-status: "backlog"
+status: "in-progress"
 priority: "medium"
 assignee: null
 epic: null
 dueDate: null
 created: "2026-12-31T09:32:59.728Z"
-modified: "2026-12-31T09:32:59.728Z"
+modified: "2026-12-31T14:45:00.954Z"
 completedAt: null
 labels: []
-order: "a7"
+order: "a0"
 ---
 # Add Profile Picture to Users
 

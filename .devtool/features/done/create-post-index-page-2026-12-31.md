@@ -1,15 +1,15 @@
 ---
 id: "create-post-index-page-2026-12-31"
-status: "backlog"
+status: "done"
 priority: "medium"
 assignee: null
 epic: null
 dueDate: null
 created: "2026-12-31T09:32:11.622Z"
-modified: "2026-12-31T09:32:11.622Z"
-completedAt: null
+modified: "2026-12-31T14:44:54.625Z"
+completedAt: "2026-12-31T14:44:54.625Z"
 labels: []
-order: "a6"
+order: "a5"
 ---
 # Create Post Index Page
 
