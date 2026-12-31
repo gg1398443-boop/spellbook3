@@ -1,5 +1,8 @@
 class PostsController < ApplicationController
-  before_action :set_post, only: %i[ edit update ]
+  before_action :set_post, only: %i[ show edit update ]
+
+  def show
+  end
 
   def new
     @post = Post.new

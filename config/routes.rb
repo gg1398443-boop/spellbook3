@@ -2,7 +2,7 @@ Rails.application.routes.draw do
   devise_for :users
   resources :requests, only: %i[ create destroy index ]
   resources :friendships, only: %i[ create destroy index ]
-  resources :posts, only: %i[ new create edit update destroy ] # add show later...
+  resources :posts # add show later...
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
