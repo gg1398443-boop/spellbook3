@@ -1,5 +1,12 @@
 <div>
     <p><%= comment.content %></p>
-    <small>Comment By <%= comment.user.email %></small>
+    <div>
+        <% if !comment.user.profile_url.nil? %>
+            <img src="<%= comment.user.profile_url %>" alt="profile_picture">    
+        <% elsif !comment.user.gravatar_url.nil? %>
+            <img src="<%= comment.user.gravatar_url %>" alt="profile_picture">
+        <% end %>
+        <small>Comment By <%= comment.user.email %></small>
+    </div>
     <small><%= time_ago_in_words(comment.created_at) %></small>
 </div>
